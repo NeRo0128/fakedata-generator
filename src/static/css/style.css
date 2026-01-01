@@ -1,0 +1,207 @@
+/* Tema Oscuro Profesional */
+body {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    color: #e4e4e4;
+    min-height: 100vh;
+}
+
+.navbar-dark {
+    background: linear-gradient(90deg, #0f3460 0%, #16213e 100%) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.card {
+    background: #1e2738;
+    border: 1px solid #2d3748;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    margin-bottom: 1rem;
+    color: #e4e4e4;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #2d3748 0%, #1e2738 100%) !important;
+    border-bottom: 2px solid #4a5568;
+    color: #e4e4e4 !important;
+}
+
+.field-row {
+    background: #2d3748;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #4a5568;
+}
+
+.field-row input,
+.field-row select {
+    margin-bottom: 10px;
+    background: #1e2738;
+    color: #e4e4e4;
+    border-color: #4a5568;
+}
+
+.field-row input:focus,
+.field-row select:focus {
+    background: #252d3d;
+    color: #e4e4e4;
+    border-color: #5a9fd4;
+    box-shadow: 0 0 0 0.2rem rgba(90, 159, 212, 0.25);
+}
+
+#connection-status.connected {
+    background-color: #1e4620;
+    color: #7bed9f;
+    border-color: #2ecc71;
+}
+
+#connection-status.disconnected {
+    background-color: #4a1e1e;
+    color: #ff6b81;
+    border-color: #e74c3c;
+}
+
+.table-preview {
+    max-height: 400px;
+    overflow-y: auto;
+    background: #1e2738;
+}
+
+.table {
+    color: #e4e4e4;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.table-bordered {
+    border-color: #4a5568;
+}
+
+.table-bordered th,
+.table-bordered td {
+    border-color: #4a5568;
+}
+
+.loading {
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.loading.show {
+    display: block;
+}
+
+.progress-container {
+    display: none;
+}
+
+.progress-container.show {
+    display: block;
+}
+
+/* Estilos para inputs y selects */
+.form-control, .form-select {
+    background: #2d3748;
+    color: #e4e4e4;
+    border-color: #4a5568;
+}
+
+.form-control:focus, .form-select:focus {
+    background: #252d3d;
+    color: #e4e4e4;
+    border-color: #5a9fd4;
+    box-shadow: 0 0 0 0.2rem rgba(90, 159, 212, 0.25);
+}
+
+.form-control::placeholder {
+    color: #8892a6;
+}
+
+/* Tabs */
+.nav-tabs {
+    border-bottom-color: #4a5568;
+}
+
+.nav-tabs .nav-link {
+    color: #8892a6;
+    background: #1e2738;
+    border-color: #4a5568;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #e4e4e4;
+    background: #2d3748;
+    border-color: #4a5568;
+}
+
+.nav-tabs .nav-link.active {
+    color: #5a9fd4;
+    background: #2d3748;
+    border-color: #4a5568 #4a5568 #2d3748;
+}
+
+.tab-content {
+    background: #2d3748;
+    border-color: #4a5568;
+}
+
+/* Botones */
+.btn-primary {
+    background: linear-gradient(135deg, #5a9fd4 0%, #4a8cc4 100%);
+    border: none;
+    box-shadow: 0 2px 8px rgba(90, 159, 212, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #4a8cc4 0%, #3a7cb4 100%);
+    box-shadow: 0 4px 12px rgba(90, 159, 212, 0.5);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    border: none;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+}
+
+.btn-info {
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    border: none;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    border: none;
+}
+
+/* Modal */
+.modal-content {
+    background: #1e2738;
+    border: 1px solid #4a5568;
+    color: #e4e4e4;
+}
+
+.modal-header {
+    border-bottom-color: #4a5568;
+    background: linear-gradient(135deg, #2d3748 0%, #1e2738 100%);
+}
+
+.modal-footer {
+    border-top-color: #4a5568;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+/* Logo PostgreSQL en modal */
+.postgres-logo {
+    width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+}
